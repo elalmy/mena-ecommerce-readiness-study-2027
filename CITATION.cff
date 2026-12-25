@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you cite this benchmark study or use the anonymized dataset, please cite it using the metadata below."
+type: dataset
+title: "State of MENA E-Commerce Readiness 2027: Technical SEO, Arabic RTL Localization, Ad Tracking, and AI Crawlability Across Public Storefronts"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://ahmed-abdelhamed.com/en/mena-ecommerce-study-2027/"
+repository-code: "https://github.com/elalmy/mena-ecommerce-readiness-study-2027"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Abdelhamed"
+    given-names: "Ahmed"
+    website: "https://ahmed-abdelhamed.com/"
+    # orcid: "https://orcid.org/0009-XXXX-XXXX-XXXX"
+keywords:
+  - "MENA e-commerce"
+  - "Arabic RTL"
+  - "technical SEO"
+  - "ad tracking"
+  - "Meta Pixel"
+  - "AI crawlability"
+  - "llms.txt"
+  - "robots.txt"
+  - "Salla"
+  - "Zid"
+  - "WooCommerce"
+  - "Shopify"
+  - "EasyOrders"

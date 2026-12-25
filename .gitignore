@@ -1,0 +1,11 @@
+# Never commit private raw URL lists or un-anonymized crawl outputs
+private/
+*private*
+raw_audit_results.json
+candidates.json
+cc_samples.json
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

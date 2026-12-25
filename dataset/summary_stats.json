@@ -1,0 +1,4876 @@
+{
+  "study_title": "State of MENA E-Commerce Readiness 2027",
+  "audit_date": "2026-12-25",
+  "auditor_engine": "apify-mena-store-auditor v1.0.0 (HTTP-only, robots.txt-compliant)",
+  "total_candidates_attempted": 246,
+  "audit_status_breakdown": {
+    "ok": 164,
+    "error": 29,
+    "http_error": 4,
+    "rate_limited": 3,
+    "blocked": 38,
+    "robots_disallowed": 3,
+    "timeout": 5
+  },
+  "excluded_thin_html": 2,
+  "final_clean_sample_n": 162,
+  "overall": {
+    "n": 162,
+    "mean_overall": 72.7,
+    "median_overall": 74.0,
+    "mean_seo": 79.5,
+    "mean_localization": 87.3,
+    "mean_tracking": 60.5,
+    "mean_ai": 61.6,
+    "median_ttfb_ms": 354,
+    "p75_ttfb_ms": 535,
+    "mean_html_kb": 603.6,
+    "arabic_content_stores": 112,
+    "rtl_mismatch_among_arabic": {
+      "count": 31,
+      "den": 112,
+      "pct": 27.7,
+      "ci95": [
+        20.2,
+        36.6
+      ]
+    },
+    "lang_mismatch_among_arabic": {
+      "count": 22,
+      "den": 112,
+      "pct": 19.6,
+      "ci95": [
+        13.3,
+        28.0
+      ]
+    },
+    "has_hreflang": {
+      "count": 103,
+      "den": 162,
+      "pct": 63.6,
+      "ci95": [
+        55.9,
+        70.6
+      ]
+    },
+    "canonical_missing": {
+      "count": 38,
+      "den": 162,
+      "pct": 23.5,
+      "ci95": [
+        17.6,
+        30.5
+      ]
+    },
+    "missing_meta_desc": {
+      "count": 37,
+      "den": 162,
+      "pct": 22.8,
+      "ci95": [
+        17.0,
+        29.9
+      ]
+    },
+    "is_noindex": {
+      "count": 0,
+      "den": 162,
+      "pct": 0.0,
+      "ci95": [
+        0.0,
+        2.3
+      ]
+    },
+    "missing_h1": {
+      "count": 46,
+      "den": 162,
+      "pct": 28.4,
+      "ci95": [
+        22.0,
+        35.8
+      ]
+    },
+    "multiple_h1": {
+      "count": 12,
+      "den": 162,
+      "pct": 7.4,
+      "ci95": [
+        4.3,
+        12.5
+      ]
+    },
+    "has_jsonld": {
+      "count": 117,
+      "den": 162,
+      "pct": 72.2,
+      "ci95": [
+        64.9,
+        78.5
+      ]
+    },
+    "jsonld_invalid": {
+      "count": 2,
+      "den": 162,
+      "pct": 1.2,
+      "ci95": [
+        0.3,
+        4.4
+      ]
+    },
+    "has_org_or_store_schema": {
+      "count": 104,
+      "den": 162,
+      "pct": 64.2,
+      "ci95": [
+        56.6,
+        71.2
+      ]
+    },
+    "has_product_schema": {
+      "count": 6,
+      "den": 162,
+      "pct": 3.7,
+      "ci95": [
+        1.7,
+        7.8
+      ]
+    },
+    "has_og_image": {
+      "count": 95,
+      "den": 162,
+      "pct": 58.6,
+      "ci95": [
+        50.9,
+        65.9
+      ]
+    },
+    "has_any_tracking": {
+      "count": 108,
+      "den": 162,
+      "pct": 66.7,
+      "ci95": [
+        59.1,
+        73.5
+      ]
+    },
+    "has_gtm": {
+      "count": 90,
+      "den": 162,
+      "pct": 55.6,
+      "ci95": [
+        47.9,
+        63.0
+      ]
+    },
+    "has_meta_pixel": {
+      "count": 15,
+      "den": 162,
+      "pct": 9.3,
+      "ci95": [
+        5.7,
+        14.7
+      ]
+    },
+    "has_ga4": {
+      "count": 15,
+      "den": 162,
+      "pct": 9.3,
+      "ci95": [
+        5.7,
+        14.7
+      ]
+    },
+    "has_tiktok_pixel": {
+      "count": 6,
+      "den": 162,
+      "pct": 3.7,
+      "ci95": [
+        1.7,
+        7.8
+      ]
+    },
+    "has_snapchat_pixel": {
+      "count": 6,
+      "den": 162,
+      "pct": 3.7,
+      "ci95": [
+        1.7,
+        7.8
+      ]
+    },
+    "has_google_ads": {
+      "count": 4,
+      "den": 162,
+      "pct": 2.5,
+      "ci95": [
+        1.0,
+        6.2
+      ]
+    },
+    "has_clarity": {
+      "count": 23,
+      "den": 162,
+      "pct": 14.2,
+      "ci95": [
+        9.7,
+        20.4
+      ]
+    },
+    "has_duplicate_tracking": {
+      "count": 22,
+      "den": 162,
+      "pct": 13.6,
+      "ci95": [
+        9.1,
+        19.7
+      ]
+    },
+    "robots_exists": {
+      "count": 125,
+      "den": 162,
+      "pct": 77.2,
+      "ci95": [
+        70.1,
+        83.0
+      ]
+    },
+    "sitemap_exists": {
+      "count": 117,
+      "den": 162,
+      "pct": 72.2,
+      "ci95": [
+        64.9,
+        78.5
+      ]
+    },
+    "blocks_gptbot": {
+      "count": 3,
+      "den": 162,
+      "pct": 1.9,
+      "ci95": [
+        0.6,
+        5.3
+      ]
+    },
+    "blocks_claudebot": {
+      "count": 2,
+      "den": 162,
+      "pct": 1.2,
+      "ci95": [
+        0.3,
+        4.4
+      ]
+    },
+    "blocks_perplexitybot": {
+      "count": 1,
+      "den": 162,
+      "pct": 0.6,
+      "ci95": [
+        0.1,
+        3.4
+      ]
+    },
+    "blocks_any_ai_bot": {
+      "count": 3,
+      "den": 162,
+      "pct": 1.9,
+      "ci95": [
+        0.6,
+        5.3
+      ]
+    },
+    "has_llms_txt": {
+      "count": 57,
+      "den": 162,
+      "pct": 35.2,
+      "ci95": [
+        28.3,
+        42.8
+      ]
+    },
+    "has_llms_full_txt": {
+      "count": 46,
+      "den": 162,
+      "pct": 28.4,
+      "ci95": [
+        22.0,
+        35.8
+      ]
+    },
+    "supports_markdown_accept": {
+      "count": 58,
+      "den": 162,
+      "pct": 35.8,
+      "ci95": [
+        28.8,
+        43.4
+      ]
+    },
+    "has_mcp_server_card": {
+      "count": 52,
+      "den": 162,
+      "pct": 32.1,
+      "ci95": [
+        25.4,
+        39.6
+      ]
+    }
+  },
+  "by_platform": {
+    "custom_or_other": {
+      "n": 54,
+      "mean_overall": 71.9,
+      "median_overall": 73.5,
+      "mean_seo": 78.2,
+      "mean_localization": 84.6,
+      "mean_tracking": 67.6,
+      "mean_ai": 56.3,
+      "median_ttfb_ms": 354,
+      "p75_ttfb_ms": 529,
+      "mean_html_kb": 682.3,
+      "arabic_content_stores": 31,
+      "rtl_mismatch_among_arabic": {
+        "count": 12,
+        "den": 31,
+        "pct": 38.7,
+        "ci95": [
+          23.7,
+          56.2
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 9,
+        "den": 31,
+        "pct": 29.0,
+        "ci95": [
+          16.1,
+          46.6
+        ]
+      },
+      "has_hreflang": {
+        "count": 36,
+        "den": 54,
+        "pct": 66.7,
+        "ci95": [
+          53.4,
+          77.8
+        ]
+      },
+      "canonical_missing": {
+        "count": 11,
+        "den": 54,
+        "pct": 20.4,
+        "ci95": [
+          11.8,
+          32.9
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 7,
+        "den": 54,
+        "pct": 13.0,
+        "ci95": [
+          6.4,
+          24.4
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 54,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          6.6
+        ]
+      },
+      "missing_h1": {
+        "count": 28,
+        "den": 54,
+        "pct": 51.9,
+        "ci95": [
+          38.9,
+          64.6
+        ]
+      },
+      "multiple_h1": {
+        "count": 6,
+        "den": 54,
+        "pct": 11.1,
+        "ci95": [
+          5.2,
+          22.2
+        ]
+      },
+      "has_jsonld": {
+        "count": 42,
+        "den": 54,
+        "pct": 77.8,
+        "ci95": [
+          65.1,
+          86.8
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 1,
+        "den": 54,
+        "pct": 1.9,
+        "ci95": [
+          0.3,
+          9.8
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 36,
+        "den": 54,
+        "pct": 66.7,
+        "ci95": [
+          53.4,
+          77.8
+        ]
+      },
+      "has_product_schema": {
+        "count": 0,
+        "den": 54,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          6.6
+        ]
+      },
+      "has_og_image": {
+        "count": 26,
+        "den": 54,
+        "pct": 48.1,
+        "ci95": [
+          35.4,
+          61.1
+        ]
+      },
+      "has_any_tracking": {
+        "count": 40,
+        "den": 54,
+        "pct": 74.1,
+        "ci95": [
+          61.1,
+          83.9
+        ]
+      },
+      "has_gtm": {
+        "count": 35,
+        "den": 54,
+        "pct": 64.8,
+        "ci95": [
+          51.5,
+          76.2
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 5,
+        "den": 54,
+        "pct": 9.3,
+        "ci95": [
+          4.0,
+          19.9
+        ]
+      },
+      "has_ga4": {
+        "count": 8,
+        "den": 54,
+        "pct": 14.8,
+        "ci95": [
+          7.7,
+          26.6
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 2,
+        "den": 54,
+        "pct": 3.7,
+        "ci95": [
+          1.0,
+          12.5
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 1,
+        "den": 54,
+        "pct": 1.9,
+        "ci95": [
+          0.3,
+          9.8
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 54,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          6.6
+        ]
+      },
+      "has_clarity": {
+        "count": 6,
+        "den": 54,
+        "pct": 11.1,
+        "ci95": [
+          5.2,
+          22.2
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 3,
+        "den": 54,
+        "pct": 5.6,
+        "ci95": [
+          1.9,
+          15.1
+        ]
+      },
+      "robots_exists": {
+        "count": 53,
+        "den": 54,
+        "pct": 98.1,
+        "ci95": [
+          90.2,
+          99.7
+        ]
+      },
+      "sitemap_exists": {
+        "count": 50,
+        "den": 54,
+        "pct": 92.6,
+        "ci95": [
+          82.4,
+          97.1
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 2,
+        "den": 54,
+        "pct": 3.7,
+        "ci95": [
+          1.0,
+          12.5
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 2,
+        "den": 54,
+        "pct": 3.7,
+        "ci95": [
+          1.0,
+          12.5
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 1,
+        "den": 54,
+        "pct": 1.9,
+        "ci95": [
+          0.3,
+          9.8
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 2,
+        "den": 54,
+        "pct": 3.7,
+        "ci95": [
+          1.0,
+          12.5
+        ]
+      },
+      "has_llms_txt": {
+        "count": 8,
+        "den": 54,
+        "pct": 14.8,
+        "ci95": [
+          7.7,
+          26.6
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 2,
+        "den": 54,
+        "pct": 3.7,
+        "ci95": [
+          1.0,
+          12.5
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 4,
+        "den": 54,
+        "pct": 7.4,
+        "ci95": [
+          2.9,
+          17.6
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 54,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          6.6
+        ]
+      }
+    },
+    "salla": {
+      "n": 51,
+      "mean_overall": 72.6,
+      "median_overall": 75,
+      "mean_seo": 78.3,
+      "mean_localization": 100,
+      "mean_tracking": 56.3,
+      "mean_ai": 56.0,
+      "median_ttfb_ms": 368,
+      "p75_ttfb_ms": 553,
+      "mean_html_kb": 170.4,
+      "arabic_content_stores": 51,
+      "rtl_mismatch_among_arabic": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_hreflang": {
+        "count": 26,
+        "den": 51,
+        "pct": 51.0,
+        "ci95": [
+          37.7,
+          64.1
+        ]
+      },
+      "canonical_missing": {
+        "count": 22,
+        "den": 51,
+        "pct": 43.1,
+        "ci95": [
+          30.5,
+          56.7
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 24,
+        "den": 51,
+        "pct": 47.1,
+        "ci95": [
+          34.1,
+          60.5
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "missing_h1": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "multiple_h1": {
+        "count": 1,
+        "den": 51,
+        "pct": 2.0,
+        "ci95": [
+          0.3,
+          10.3
+        ]
+      },
+      "has_jsonld": {
+        "count": 30,
+        "den": 51,
+        "pct": 58.8,
+        "ci95": [
+          45.2,
+          71.2
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 29,
+        "den": 51,
+        "pct": 56.9,
+        "ci95": [
+          43.3,
+          69.5
+        ]
+      },
+      "has_product_schema": {
+        "count": 2,
+        "den": 51,
+        "pct": 3.9,
+        "ci95": [
+          1.1,
+          13.2
+        ]
+      },
+      "has_og_image": {
+        "count": 28,
+        "den": 51,
+        "pct": 54.9,
+        "ci95": [
+          41.4,
+          67.7
+        ]
+      },
+      "has_any_tracking": {
+        "count": 29,
+        "den": 51,
+        "pct": 56.9,
+        "ci95": [
+          43.3,
+          69.5
+        ]
+      },
+      "has_gtm": {
+        "count": 29,
+        "den": 51,
+        "pct": 56.9,
+        "ci95": [
+          43.3,
+          69.5
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_ga4": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_clarity": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 11,
+        "den": 51,
+        "pct": 21.6,
+        "ci95": [
+          12.5,
+          34.6
+        ]
+      },
+      "robots_exists": {
+        "count": 16,
+        "den": 51,
+        "pct": 31.4,
+        "ci95": [
+          20.3,
+          45.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 12,
+        "den": 51,
+        "pct": 23.5,
+        "ci95": [
+          14.0,
+          36.8
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 1,
+        "den": 51,
+        "pct": 2.0,
+        "ci95": [
+          0.3,
+          10.3
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 51,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.0
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 1,
+        "den": 51,
+        "pct": 2.0,
+        "ci95": [
+          0.3,
+          10.3
+        ]
+      },
+      "has_llms_txt": {
+        "count": 16,
+        "den": 51,
+        "pct": 31.4,
+        "ci95": [
+          20.3,
+          45.0
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 16,
+        "den": 51,
+        "pct": 31.4,
+        "ci95": [
+          20.3,
+          45.0
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 51,
+        "den": 51,
+        "pct": 100.0,
+        "ci95": [
+          93.0,
+          100.0
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 51,
+        "den": 51,
+        "pct": 100.0,
+        "ci95": [
+          93.0,
+          100.0
+        ]
+      }
+    },
+    "shopify": {
+      "n": 29,
+      "mean_overall": 75.9,
+      "median_overall": 75,
+      "mean_seo": 84.7,
+      "mean_localization": 74.7,
+      "mean_tracking": 50.3,
+      "mean_ai": 84.9,
+      "median_ttfb_ms": 355,
+      "p75_ttfb_ms": 498,
+      "mean_html_kb": 1126.2,
+      "arabic_content_stores": 14,
+      "rtl_mismatch_among_arabic": {
+        "count": 12,
+        "den": 14,
+        "pct": 85.7,
+        "ci95": [
+          60.1,
+          96.0
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 9,
+        "den": 14,
+        "pct": 64.3,
+        "ci95": [
+          38.8,
+          83.7
+        ]
+      },
+      "has_hreflang": {
+        "count": 25,
+        "den": 29,
+        "pct": 86.2,
+        "ci95": [
+          69.4,
+          94.5
+        ]
+      },
+      "canonical_missing": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 1,
+        "den": 29,
+        "pct": 3.4,
+        "ci95": [
+          0.6,
+          17.2
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "missing_h1": {
+        "count": 8,
+        "den": 29,
+        "pct": 27.6,
+        "ci95": [
+          14.7,
+          45.7
+        ]
+      },
+      "multiple_h1": {
+        "count": 3,
+        "den": 29,
+        "pct": 10.3,
+        "ci95": [
+          3.6,
+          26.4
+        ]
+      },
+      "has_jsonld": {
+        "count": 24,
+        "den": 29,
+        "pct": 82.8,
+        "ci95": [
+          65.5,
+          92.4
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 1,
+        "den": 29,
+        "pct": 3.4,
+        "ci95": [
+          0.6,
+          17.2
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 21,
+        "den": 29,
+        "pct": 72.4,
+        "ci95": [
+          54.3,
+          85.3
+        ]
+      },
+      "has_product_schema": {
+        "count": 2,
+        "den": 29,
+        "pct": 6.9,
+        "ci95": [
+          1.9,
+          22.0
+        ]
+      },
+      "has_og_image": {
+        "count": 23,
+        "den": 29,
+        "pct": 79.3,
+        "ci95": [
+          61.6,
+          90.2
+        ]
+      },
+      "has_any_tracking": {
+        "count": 20,
+        "den": 29,
+        "pct": 69.0,
+        "ci95": [
+          50.8,
+          82.7
+        ]
+      },
+      "has_gtm": {
+        "count": 10,
+        "den": 29,
+        "pct": 34.5,
+        "ci95": [
+          19.9,
+          52.7
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 1,
+        "den": 29,
+        "pct": 3.4,
+        "ci95": [
+          0.6,
+          17.2
+        ]
+      },
+      "has_ga4": {
+        "count": 2,
+        "den": 29,
+        "pct": 6.9,
+        "ci95": [
+          1.9,
+          22.0
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 3,
+        "den": 29,
+        "pct": 10.3,
+        "ci95": [
+          3.6,
+          26.4
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 2,
+        "den": 29,
+        "pct": 6.9,
+        "ci95": [
+          1.9,
+          22.0
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "has_clarity": {
+        "count": 13,
+        "den": 29,
+        "pct": 44.8,
+        "ci95": [
+          28.4,
+          62.5
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 3,
+        "den": 29,
+        "pct": 10.3,
+        "ci95": [
+          3.6,
+          26.4
+        ]
+      },
+      "robots_exists": {
+        "count": 29,
+        "den": 29,
+        "pct": 100.0,
+        "ci95": [
+          88.3,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 29,
+        "den": 29,
+        "pct": 100.0,
+        "ci95": [
+          88.3,
+          100.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "has_llms_txt": {
+        "count": 28,
+        "den": 29,
+        "pct": 96.6,
+        "ci95": [
+          82.8,
+          99.4
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 28,
+        "den": 29,
+        "pct": 96.6,
+        "ci95": [
+          82.8,
+          99.4
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 29,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          11.7
+        ]
+      }
+    },
+    "magento": {
+      "n": 9,
+      "mean_overall": 71.7,
+      "median_overall": 71,
+      "mean_seo": 78,
+      "mean_localization": 76.1,
+      "mean_tracking": 68.9,
+      "mean_ai": 61.9,
+      "median_ttfb_ms": 188,
+      "p75_ttfb_ms": 292,
+      "mean_html_kb": 1027.5,
+      "arabic_content_stores": 6,
+      "rtl_mismatch_among_arabic": {
+        "count": 4,
+        "den": 6,
+        "pct": 66.7,
+        "ci95": [
+          30.0,
+          90.3
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_hreflang": {
+        "count": 4,
+        "den": 9,
+        "pct": 44.4,
+        "ci95": [
+          18.9,
+          73.3
+        ]
+      },
+      "canonical_missing": {
+        "count": 4,
+        "den": 9,
+        "pct": 44.4,
+        "ci95": [
+          18.9,
+          73.3
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "missing_h1": {
+        "count": 4,
+        "den": 9,
+        "pct": 44.4,
+        "ci95": [
+          18.9,
+          73.3
+        ]
+      },
+      "multiple_h1": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_jsonld": {
+        "count": 8,
+        "den": 9,
+        "pct": 88.9,
+        "ci95": [
+          56.5,
+          98.0
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 7,
+        "den": 9,
+        "pct": 77.8,
+        "ci95": [
+          45.3,
+          93.7
+        ]
+      },
+      "has_product_schema": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_og_image": {
+        "count": 4,
+        "den": 9,
+        "pct": 44.4,
+        "ci95": [
+          18.9,
+          73.3
+        ]
+      },
+      "has_any_tracking": {
+        "count": 7,
+        "den": 9,
+        "pct": 77.8,
+        "ci95": [
+          45.3,
+          93.7
+        ]
+      },
+      "has_gtm": {
+        "count": 7,
+        "den": 9,
+        "pct": 77.8,
+        "ci95": [
+          45.3,
+          93.7
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 3,
+        "den": 9,
+        "pct": 33.3,
+        "ci95": [
+          12.1,
+          64.6
+        ]
+      },
+      "has_ga4": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_google_ads": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_clarity": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 2,
+        "den": 9,
+        "pct": 22.2,
+        "ci95": [
+          6.3,
+          54.7
+        ]
+      },
+      "robots_exists": {
+        "count": 9,
+        "den": 9,
+        "pct": 100.0,
+        "ci95": [
+          70.1,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 8,
+        "den": 9,
+        "pct": 88.9,
+        "ci95": [
+          56.5,
+          98.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_llms_txt": {
+        "count": 3,
+        "den": 9,
+        "pct": 33.3,
+        "ci95": [
+          12.1,
+          64.6
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      }
+    },
+    "wordpress": {
+      "n": 6,
+      "mean_overall": 59.8,
+      "median_overall": 59.0,
+      "mean_seo": 68.5,
+      "mean_localization": 76.7,
+      "mean_tracking": 38.3,
+      "mean_ai": 51.5,
+      "median_ttfb_ms": 768,
+      "p75_ttfb_ms": 1190,
+      "mean_html_kb": 161.0,
+      "arabic_content_stores": 1,
+      "rtl_mismatch_among_arabic": {
+        "count": 1,
+        "den": 1,
+        "pct": 100.0,
+        "ci95": [
+          20.7,
+          100.0
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 1,
+        "den": 1,
+        "pct": 100.0,
+        "ci95": [
+          20.7,
+          100.0
+        ]
+      },
+      "has_hreflang": {
+        "count": 3,
+        "den": 6,
+        "pct": 50.0,
+        "ci95": [
+          18.8,
+          81.2
+        ]
+      },
+      "canonical_missing": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 3,
+        "den": 6,
+        "pct": 50.0,
+        "ci95": [
+          18.8,
+          81.2
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "missing_h1": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "multiple_h1": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "has_jsonld": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_product_schema": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_og_image": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "has_any_tracking": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_gtm": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_ga4": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_clarity": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "robots_exists": {
+        "count": 5,
+        "den": 6,
+        "pct": 83.3,
+        "ci95": [
+          43.6,
+          97.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 6,
+        "den": 6,
+        "pct": 100.0,
+        "ci95": [
+          61.0,
+          100.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_llms_txt": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      }
+    },
+    "woocommerce": {
+      "n": 6,
+      "mean_overall": 74.5,
+      "median_overall": 74.0,
+      "mean_seo": 82.8,
+      "mean_localization": 75.8,
+      "mean_tracking": 71.7,
+      "mean_ai": 64.7,
+      "median_ttfb_ms": 126,
+      "p75_ttfb_ms": 187,
+      "mean_html_kb": 883.5,
+      "arabic_content_stores": 5,
+      "rtl_mismatch_among_arabic": {
+        "count": 2,
+        "den": 5,
+        "pct": 40.0,
+        "ci95": [
+          11.8,
+          76.9
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 2,
+        "den": 5,
+        "pct": 40.0,
+        "ci95": [
+          11.8,
+          76.9
+        ]
+      },
+      "has_hreflang": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "canonical_missing": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "missing_h1": {
+        "count": 4,
+        "den": 6,
+        "pct": 66.7,
+        "ci95": [
+          30.0,
+          90.3
+        ]
+      },
+      "multiple_h1": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_jsonld": {
+        "count": 5,
+        "den": 6,
+        "pct": 83.3,
+        "ci95": [
+          43.6,
+          97.0
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 4,
+        "den": 6,
+        "pct": 66.7,
+        "ci95": [
+          30.0,
+          90.3
+        ]
+      },
+      "has_product_schema": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_og_image": {
+        "count": 5,
+        "den": 6,
+        "pct": 83.3,
+        "ci95": [
+          43.6,
+          97.0
+        ]
+      },
+      "has_any_tracking": {
+        "count": 5,
+        "den": 6,
+        "pct": 83.3,
+        "ci95": [
+          43.6,
+          97.0
+        ]
+      },
+      "has_gtm": {
+        "count": 4,
+        "den": 6,
+        "pct": 66.7,
+        "ci95": [
+          30.0,
+          90.3
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 5,
+        "den": 6,
+        "pct": 83.3,
+        "ci95": [
+          43.6,
+          97.0
+        ]
+      },
+      "has_ga4": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_google_ads": {
+        "count": 1,
+        "den": 6,
+        "pct": 16.7,
+        "ci95": [
+          3.0,
+          56.4
+        ]
+      },
+      "has_clarity": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "robots_exists": {
+        "count": 6,
+        "den": 6,
+        "pct": 100.0,
+        "ci95": [
+          61.0,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 6,
+        "den": 6,
+        "pct": 100.0,
+        "ci95": [
+          61.0,
+          100.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "has_llms_txt": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 2,
+        "den": 6,
+        "pct": 33.3,
+        "ci95": [
+          9.7,
+          70.0
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 6,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          39.0
+        ]
+      }
+    },
+    "zid": {
+      "n": 4,
+      "mean_overall": 80.2,
+      "median_overall": 79.5,
+      "mean_seo": 83.5,
+      "mean_localization": 100,
+      "mean_tracking": 87.5,
+      "mean_ai": 54,
+      "median_ttfb_ms": 544,
+      "p75_ttfb_ms": 2281,
+      "mean_html_kb": 366.1,
+      "arabic_content_stores": 4,
+      "rtl_mismatch_among_arabic": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_hreflang": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "canonical_missing": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "missing_h1": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "multiple_h1": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_jsonld": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "has_product_schema": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_og_image": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "has_any_tracking": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "has_gtm": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_ga4": {
+        "count": 3,
+        "den": 4,
+        "pct": 75.0,
+        "ci95": [
+          30.1,
+          95.4
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_clarity": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "robots_exists": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_llms_txt": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      }
+    },
+    "opencart": {
+      "n": 3,
+      "mean_overall": 75.7,
+      "median_overall": 77,
+      "mean_seo": 86.7,
+      "mean_localization": 100,
+      "mean_tracking": 65,
+      "mean_ai": 49,
+      "median_ttfb_ms": 360,
+      "p75_ttfb_ms": 960,
+      "mean_html_kb": 867.8,
+      "arabic_content_stores": 0,
+      "rtl_mismatch_among_arabic": {
+        "count": 0,
+        "den": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 0,
+        "den": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "has_hreflang": {
+        "count": 3,
+        "den": 3,
+        "pct": 100.0,
+        "ci95": [
+          43.8,
+          100.0
+        ]
+      },
+      "canonical_missing": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "missing_h1": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "multiple_h1": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_jsonld": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "has_product_schema": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_og_image": {
+        "count": 3,
+        "den": 3,
+        "pct": 100.0,
+        "ci95": [
+          43.8,
+          100.0
+        ]
+      },
+      "has_any_tracking": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "has_gtm": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_ga4": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_google_ads": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "has_clarity": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "robots_exists": {
+        "count": 3,
+        "den": 3,
+        "pct": 100.0,
+        "ci95": [
+          43.8,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_llms_txt": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      }
+    }
+  },
+  "by_market": {
+    "Saudi Arabia": {
+      "n": 77,
+      "mean_overall": 73.0,
+      "median_overall": 75,
+      "mean_seo": 78.7,
+      "mean_localization": 96.2,
+      "mean_tracking": 60.3,
+      "mean_ai": 56.7,
+      "median_ttfb_ms": 348,
+      "p75_ttfb_ms": 553,
+      "mean_html_kb": 279.3,
+      "arabic_content_stores": 70,
+      "rtl_mismatch_among_arabic": {
+        "count": 4,
+        "den": 70,
+        "pct": 5.7,
+        "ci95": [
+          2.2,
+          13.8
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 2,
+        "den": 70,
+        "pct": 2.9,
+        "ci95": [
+          0.8,
+          9.8
+        ]
+      },
+      "has_hreflang": {
+        "count": 41,
+        "den": 77,
+        "pct": 53.2,
+        "ci95": [
+          42.2,
+          64.0
+        ]
+      },
+      "canonical_missing": {
+        "count": 25,
+        "den": 77,
+        "pct": 32.5,
+        "ci95": [
+          23.1,
+          43.5
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 27,
+        "den": 77,
+        "pct": 35.1,
+        "ci95": [
+          25.3,
+          46.2
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 77,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          4.8
+        ]
+      },
+      "missing_h1": {
+        "count": 9,
+        "den": 77,
+        "pct": 11.7,
+        "ci95": [
+          6.3,
+          20.7
+        ]
+      },
+      "multiple_h1": {
+        "count": 3,
+        "den": 77,
+        "pct": 3.9,
+        "ci95": [
+          1.3,
+          10.8
+        ]
+      },
+      "has_jsonld": {
+        "count": 52,
+        "den": 77,
+        "pct": 67.5,
+        "ci95": [
+          56.5,
+          76.9
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 77,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          4.8
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 46,
+        "den": 77,
+        "pct": 59.7,
+        "ci95": [
+          48.6,
+          70.0
+        ]
+      },
+      "has_product_schema": {
+        "count": 3,
+        "den": 77,
+        "pct": 3.9,
+        "ci95": [
+          1.3,
+          10.8
+        ]
+      },
+      "has_og_image": {
+        "count": 43,
+        "den": 77,
+        "pct": 55.8,
+        "ci95": [
+          44.7,
+          66.4
+        ]
+      },
+      "has_any_tracking": {
+        "count": 50,
+        "den": 77,
+        "pct": 64.9,
+        "ci95": [
+          53.8,
+          74.7
+        ]
+      },
+      "has_gtm": {
+        "count": 48,
+        "den": 77,
+        "pct": 62.3,
+        "ci95": [
+          51.2,
+          72.3
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 1,
+        "den": 77,
+        "pct": 1.3,
+        "ci95": [
+          0.2,
+          7.0
+        ]
+      },
+      "has_ga4": {
+        "count": 4,
+        "den": 77,
+        "pct": 5.2,
+        "ci95": [
+          2.0,
+          12.6
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "den": 77,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          4.8
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 2,
+        "den": 77,
+        "pct": 2.6,
+        "ci95": [
+          0.7,
+          9.0
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 77,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          4.8
+        ]
+      },
+      "has_clarity": {
+        "count": 6,
+        "den": 77,
+        "pct": 7.8,
+        "ci95": [
+          3.6,
+          16.0
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 14,
+        "den": 77,
+        "pct": 18.2,
+        "ci95": [
+          11.2,
+          28.2
+        ]
+      },
+      "robots_exists": {
+        "count": 41,
+        "den": 77,
+        "pct": 53.2,
+        "ci95": [
+          42.2,
+          64.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 37,
+        "den": 77,
+        "pct": 48.1,
+        "ci95": [
+          37.3,
+          59.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 2,
+        "den": 77,
+        "pct": 2.6,
+        "ci95": [
+          0.7,
+          9.0
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 1,
+        "den": 77,
+        "pct": 1.3,
+        "ci95": [
+          0.2,
+          7.0
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 1,
+        "den": 77,
+        "pct": 1.3,
+        "ci95": [
+          0.2,
+          7.0
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 2,
+        "den": 77,
+        "pct": 2.6,
+        "ci95": [
+          0.7,
+          9.0
+        ]
+      },
+      "has_llms_txt": {
+        "count": 21,
+        "den": 77,
+        "pct": 27.3,
+        "ci95": [
+          18.6,
+          38.1
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 19,
+        "den": 77,
+        "pct": 24.7,
+        "ci95": [
+          16.4,
+          35.4
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 53,
+        "den": 77,
+        "pct": 68.8,
+        "ci95": [
+          57.8,
+          78.1
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 51,
+        "den": 77,
+        "pct": 66.2,
+        "ci95": [
+          55.1,
+          75.8
+        ]
+      }
+    },
+    "Egypt": {
+      "n": 45,
+      "mean_overall": 72.1,
+      "median_overall": 73,
+      "mean_seo": 80.4,
+      "mean_localization": 77.3,
+      "mean_tracking": 59.4,
+      "mean_ai": 66.7,
+      "median_ttfb_ms": 371,
+      "p75_ttfb_ms": 500,
+      "mean_html_kb": 918.2,
+      "arabic_content_stores": 28,
+      "rtl_mismatch_among_arabic": {
+        "count": 17,
+        "den": 28,
+        "pct": 60.7,
+        "ci95": [
+          42.4,
+          76.4
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 10,
+        "den": 28,
+        "pct": 35.7,
+        "ci95": [
+          20.7,
+          54.2
+        ]
+      },
+      "has_hreflang": {
+        "count": 31,
+        "den": 45,
+        "pct": 68.9,
+        "ci95": [
+          54.3,
+          80.5
+        ]
+      },
+      "canonical_missing": {
+        "count": 9,
+        "den": 45,
+        "pct": 20.0,
+        "ci95": [
+          10.9,
+          33.8
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 6,
+        "den": 45,
+        "pct": 13.3,
+        "ci95": [
+          6.3,
+          26.2
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 45,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.9
+        ]
+      },
+      "missing_h1": {
+        "count": 19,
+        "den": 45,
+        "pct": 42.2,
+        "ci95": [
+          29.0,
+          56.7
+        ]
+      },
+      "multiple_h1": {
+        "count": 4,
+        "den": 45,
+        "pct": 8.9,
+        "ci95": [
+          3.5,
+          20.7
+        ]
+      },
+      "has_jsonld": {
+        "count": 34,
+        "den": 45,
+        "pct": 75.6,
+        "ci95": [
+          61.3,
+          85.8
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 1,
+        "den": 45,
+        "pct": 2.2,
+        "ci95": [
+          0.4,
+          11.6
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 31,
+        "den": 45,
+        "pct": 68.9,
+        "ci95": [
+          54.3,
+          80.5
+        ]
+      },
+      "has_product_schema": {
+        "count": 2,
+        "den": 45,
+        "pct": 4.4,
+        "ci95": [
+          1.2,
+          14.8
+        ]
+      },
+      "has_og_image": {
+        "count": 28,
+        "den": 45,
+        "pct": 62.2,
+        "ci95": [
+          47.6,
+          74.9
+        ]
+      },
+      "has_any_tracking": {
+        "count": 32,
+        "den": 45,
+        "pct": 71.1,
+        "ci95": [
+          56.6,
+          82.3
+        ]
+      },
+      "has_gtm": {
+        "count": 21,
+        "den": 45,
+        "pct": 46.7,
+        "ci95": [
+          32.9,
+          60.9
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 11,
+        "den": 45,
+        "pct": 24.4,
+        "ci95": [
+          14.2,
+          38.7
+        ]
+      },
+      "has_ga4": {
+        "count": 6,
+        "den": 45,
+        "pct": 13.3,
+        "ci95": [
+          6.3,
+          26.2
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 3,
+        "den": 45,
+        "pct": 6.7,
+        "ci95": [
+          2.3,
+          17.9
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 1,
+        "den": 45,
+        "pct": 2.2,
+        "ci95": [
+          0.4,
+          11.6
+        ]
+      },
+      "has_google_ads": {
+        "count": 2,
+        "den": 45,
+        "pct": 4.4,
+        "ci95": [
+          1.2,
+          14.8
+        ]
+      },
+      "has_clarity": {
+        "count": 10,
+        "den": 45,
+        "pct": 22.2,
+        "ci95": [
+          12.5,
+          36.3
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 5,
+        "den": 45,
+        "pct": 11.1,
+        "ci95": [
+          4.8,
+          23.5
+        ]
+      },
+      "robots_exists": {
+        "count": 44,
+        "den": 45,
+        "pct": 97.8,
+        "ci95": [
+          88.4,
+          99.6
+        ]
+      },
+      "sitemap_exists": {
+        "count": 42,
+        "den": 45,
+        "pct": 93.3,
+        "ci95": [
+          82.1,
+          97.7
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 45,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.9
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 45,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.9
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 45,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.9
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 45,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          7.9
+        ]
+      },
+      "has_llms_txt": {
+        "count": 20,
+        "den": 45,
+        "pct": 44.4,
+        "ci95": [
+          30.9,
+          58.8
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 16,
+        "den": 45,
+        "pct": 35.6,
+        "ci95": [
+          23.2,
+          50.2
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 2,
+        "den": 45,
+        "pct": 4.4,
+        "ci95": [
+          1.2,
+          14.8
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 1,
+        "den": 45,
+        "pct": 2.2,
+        "ci95": [
+          0.4,
+          11.6
+        ]
+      }
+    },
+    "UAE": {
+      "n": 24,
+      "mean_overall": 72.5,
+      "median_overall": 73.0,
+      "mean_seo": 80.1,
+      "mean_localization": 81.7,
+      "mean_tracking": 61.0,
+      "mean_ai": 63.4,
+      "median_ttfb_ms": 341,
+      "p75_ttfb_ms": 423,
+      "mean_html_kb": 871.3,
+      "arabic_content_stores": 8,
+      "rtl_mismatch_among_arabic": {
+        "count": 6,
+        "den": 8,
+        "pct": 75.0,
+        "ci95": [
+          40.9,
+          92.9
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 6,
+        "den": 8,
+        "pct": 75.0,
+        "ci95": [
+          40.9,
+          92.9
+        ]
+      },
+      "has_hreflang": {
+        "count": 18,
+        "den": 24,
+        "pct": 75.0,
+        "ci95": [
+          55.1,
+          88.0
+        ]
+      },
+      "canonical_missing": {
+        "count": 3,
+        "den": 24,
+        "pct": 12.5,
+        "ci95": [
+          4.3,
+          31.0
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 2,
+        "den": 24,
+        "pct": 8.3,
+        "ci95": [
+          2.3,
+          25.8
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 24,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          13.8
+        ]
+      },
+      "missing_h1": {
+        "count": 11,
+        "den": 24,
+        "pct": 45.8,
+        "ci95": [
+          27.9,
+          64.9
+        ]
+      },
+      "multiple_h1": {
+        "count": 2,
+        "den": 24,
+        "pct": 8.3,
+        "ci95": [
+          2.3,
+          25.8
+        ]
+      },
+      "has_jsonld": {
+        "count": 18,
+        "den": 24,
+        "pct": 75.0,
+        "ci95": [
+          55.1,
+          88.0
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 24,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          13.8
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 17,
+        "den": 24,
+        "pct": 70.8,
+        "ci95": [
+          50.8,
+          85.1
+        ]
+      },
+      "has_product_schema": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "has_og_image": {
+        "count": 11,
+        "den": 24,
+        "pct": 45.8,
+        "ci95": [
+          27.9,
+          64.9
+        ]
+      },
+      "has_any_tracking": {
+        "count": 15,
+        "den": 24,
+        "pct": 62.5,
+        "ci95": [
+          42.7,
+          78.8
+        ]
+      },
+      "has_gtm": {
+        "count": 14,
+        "den": 24,
+        "pct": 58.3,
+        "ci95": [
+          38.8,
+          75.5
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "has_ga4": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 0,
+        "den": 24,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          13.8
+        ]
+      },
+      "has_google_ads": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "has_clarity": {
+        "count": 4,
+        "den": 24,
+        "pct": 16.7,
+        "ci95": [
+          6.7,
+          35.9
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "robots_exists": {
+        "count": 24,
+        "den": 24,
+        "pct": 100.0,
+        "ci95": [
+          86.2,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 22,
+        "den": 24,
+        "pct": 91.7,
+        "ci95": [
+          74.2,
+          97.7
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 24,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          13.8
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 1,
+        "den": 24,
+        "pct": 4.2,
+        "ci95": [
+          0.7,
+          20.2
+        ]
+      },
+      "has_llms_txt": {
+        "count": 9,
+        "den": 24,
+        "pct": 37.5,
+        "ci95": [
+          21.2,
+          57.3
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 5,
+        "den": 24,
+        "pct": 20.8,
+        "ci95": [
+          9.2,
+          40.5
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 2,
+        "den": 24,
+        "pct": 8.3,
+        "ci95": [
+          2.3,
+          25.8
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 24,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          13.8
+        ]
+      }
+    },
+    "Kuwait": {
+      "n": 9,
+      "mean_overall": 72.2,
+      "median_overall": 74,
+      "mean_seo": 80.9,
+      "mean_localization": 76.7,
+      "mean_tracking": 57.2,
+      "mean_ai": 68.2,
+      "median_ttfb_ms": 437,
+      "p75_ttfb_ms": 843,
+      "mean_html_kb": 644.5,
+      "arabic_content_stores": 4,
+      "rtl_mismatch_among_arabic": {
+        "count": 3,
+        "den": 4,
+        "pct": 75.0,
+        "ci95": [
+          30.1,
+          95.4
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 3,
+        "den": 4,
+        "pct": 75.0,
+        "ci95": [
+          30.1,
+          95.4
+        ]
+      },
+      "has_hreflang": {
+        "count": 7,
+        "den": 9,
+        "pct": 77.8,
+        "ci95": [
+          45.3,
+          93.7
+        ]
+      },
+      "canonical_missing": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "missing_h1": {
+        "count": 3,
+        "den": 9,
+        "pct": 33.3,
+        "ci95": [
+          12.1,
+          64.6
+        ]
+      },
+      "multiple_h1": {
+        "count": 3,
+        "den": 9,
+        "pct": 33.3,
+        "ci95": [
+          12.1,
+          64.6
+        ]
+      },
+      "has_jsonld": {
+        "count": 8,
+        "den": 9,
+        "pct": 88.9,
+        "ci95": [
+          56.5,
+          98.0
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 6,
+        "den": 9,
+        "pct": 66.7,
+        "ci95": [
+          35.4,
+          87.9
+        ]
+      },
+      "has_product_schema": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_og_image": {
+        "count": 7,
+        "den": 9,
+        "pct": 77.8,
+        "ci95": [
+          45.3,
+          93.7
+        ]
+      },
+      "has_any_tracking": {
+        "count": 6,
+        "den": 9,
+        "pct": 66.7,
+        "ci95": [
+          35.4,
+          87.9
+        ]
+      },
+      "has_gtm": {
+        "count": 4,
+        "den": 9,
+        "pct": 44.4,
+        "ci95": [
+          18.9,
+          73.3
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_ga4": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 2,
+        "den": 9,
+        "pct": 22.2,
+        "ci95": [
+          6.3,
+          54.7
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_clarity": {
+        "count": 2,
+        "den": 9,
+        "pct": 22.2,
+        "ci95": [
+          6.3,
+          54.7
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 1,
+        "den": 9,
+        "pct": 11.1,
+        "ci95": [
+          2.0,
+          43.5
+        ]
+      },
+      "robots_exists": {
+        "count": 9,
+        "den": 9,
+        "pct": 100.0,
+        "ci95": [
+          70.1,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 9,
+        "den": 9,
+        "pct": 100.0,
+        "ci95": [
+          70.1,
+          100.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_llms_txt": {
+        "count": 4,
+        "den": 9,
+        "pct": 44.4,
+        "ci95": [
+          18.9,
+          73.3
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 4,
+        "den": 9,
+        "pct": 44.4,
+        "ci95": [
+          18.9,
+          73.3
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 9,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          29.9
+        ]
+      }
+    },
+    "Other MENA": {
+      "n": 4,
+      "mean_overall": 80.5,
+      "median_overall": 78.5,
+      "mean_seo": 82,
+      "mean_localization": 95,
+      "mean_tracking": 77.5,
+      "mean_ai": 70,
+      "median_ttfb_ms": 266,
+      "p75_ttfb_ms": 11451,
+      "mean_html_kb": 1034.4,
+      "arabic_content_stores": 1,
+      "rtl_mismatch_among_arabic": {
+        "count": 0,
+        "den": 1,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          79.3
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 0,
+        "den": 1,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          79.3
+        ]
+      },
+      "has_hreflang": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "canonical_missing": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "missing_h1": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "multiple_h1": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_jsonld": {
+        "count": 3,
+        "den": 4,
+        "pct": 75.0,
+        "ci95": [
+          30.1,
+          95.4
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 2,
+        "den": 4,
+        "pct": 50.0,
+        "ci95": [
+          15.0,
+          85.0
+        ]
+      },
+      "has_product_schema": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_og_image": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "has_any_tracking": {
+        "count": 3,
+        "den": 4,
+        "pct": 75.0,
+        "ci95": [
+          30.1,
+          95.4
+        ]
+      },
+      "has_gtm": {
+        "count": 2,
+        "den": 4,
+        "pct": 50.0,
+        "ci95": [
+          15.0,
+          85.0
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "has_ga4": {
+        "count": 2,
+        "den": 4,
+        "pct": 50.0,
+        "ci95": [
+          15.0,
+          85.0
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_google_ads": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "has_clarity": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "robots_exists": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 4,
+        "den": 4,
+        "pct": 100.0,
+        "ci95": [
+          51.0,
+          100.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      },
+      "has_llms_txt": {
+        "count": 2,
+        "den": 4,
+        "pct": 50.0,
+        "ci95": [
+          15.0,
+          85.0
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 1,
+        "den": 4,
+        "pct": 25.0,
+        "ci95": [
+          4.6,
+          69.9
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 4,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          49.0
+        ]
+      }
+    },
+    "Other GCC": {
+      "n": 3,
+      "mean_overall": 69,
+      "median_overall": 69,
+      "mean_seo": 72.3,
+      "mean_localization": 71.7,
+      "mean_tracking": 65,
+      "mean_ai": 64.7,
+      "median_ttfb_ms": 322,
+      "p75_ttfb_ms": 824,
+      "mean_html_kb": 1366.1,
+      "arabic_content_stores": 1,
+      "rtl_mismatch_among_arabic": {
+        "count": 1,
+        "den": 1,
+        "pct": 100.0,
+        "ci95": [
+          20.7,
+          100.0
+        ]
+      },
+      "lang_mismatch_among_arabic": {
+        "count": 1,
+        "den": 1,
+        "pct": 100.0,
+        "ci95": [
+          20.7,
+          100.0
+        ]
+      },
+      "has_hreflang": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "canonical_missing": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "missing_meta_desc": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "is_noindex": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "missing_h1": {
+        "count": 3,
+        "den": 3,
+        "pct": 100.0,
+        "ci95": [
+          43.8,
+          100.0
+        ]
+      },
+      "multiple_h1": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_jsonld": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "jsonld_invalid": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_org_or_store_schema": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "has_product_schema": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_og_image": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "has_any_tracking": {
+        "count": 2,
+        "den": 3,
+        "pct": 66.7,
+        "ci95": [
+          20.8,
+          93.9
+        ]
+      },
+      "has_gtm": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_meta_pixel": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_ga4": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_tiktok_pixel": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_snapchat_pixel": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_google_ads": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_clarity": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_duplicate_tracking": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "robots_exists": {
+        "count": 3,
+        "den": 3,
+        "pct": 100.0,
+        "ci95": [
+          43.8,
+          100.0
+        ]
+      },
+      "sitemap_exists": {
+        "count": 3,
+        "den": 3,
+        "pct": 100.0,
+        "ci95": [
+          43.8,
+          100.0
+        ]
+      },
+      "blocks_gptbot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "blocks_claudebot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "blocks_perplexitybot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "blocks_any_ai_bot": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_llms_txt": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "has_llms_full_txt": {
+        "count": 1,
+        "den": 3,
+        "pct": 33.3,
+        "ci95": [
+          6.1,
+          79.2
+        ]
+      },
+      "supports_markdown_accept": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      },
+      "has_mcp_server_card": {
+        "count": 0,
+        "den": 3,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          56.2
+        ]
+      }
+    }
+  },
+  "top_issues": [
+    {
+      "code": "ai_missing_llms_full_txt",
+      "category": "aiReadiness",
+      "severity": "info",
+      "title": "Missing /llms-full.txt",
+      "count": 116,
+      "pct": 71.6
+    },
+    {
+      "code": "ai_missing_mcp_card",
+      "category": "aiReadiness",
+      "severity": "info",
+      "title": "No MCP server-card.json found",
+      "count": 110,
+      "pct": 67.9
+    },
+    {
+      "code": "ai_missing_llms_txt",
+      "category": "aiReadiness",
+      "severity": "low",
+      "title": "Missing /llms.txt",
+      "count": 105,
+      "pct": 64.8
+    },
+    {
+      "code": "ai_no_markdown_negotiation",
+      "category": "aiReadiness",
+      "severity": "info",
+      "title": "Accept: text/markdown not supported",
+      "count": 104,
+      "pct": 64.2
+    },
+    {
+      "code": "seo_title_length",
+      "category": "seo",
+      "severity": "low",
+      "title": "Title length outside optimal range (30–65 chars)",
+      "count": 98,
+      "pct": 60.5
+    },
+    {
+      "code": "trk_gtm_only_no_inline_ga4",
+      "category": "tracking",
+      "severity": "info",
+      "title": "GTM found; no inline GA4 tag",
+      "count": 83,
+      "pct": 51.2
+    },
+    {
+      "code": "trk_no_inline_ad_pixel_gtm",
+      "category": "tracking",
+      "severity": "info",
+      "title": "No inline ad pixels (GTM detected)",
+      "count": 76,
+      "pct": 46.9
+    },
+    {
+      "code": "seo_meta_description_length",
+      "category": "seo",
+      "severity": "low",
+      "title": "Meta description length outside optimal range",
+      "count": 71,
+      "pct": 43.8
+    },
+    {
+      "code": "seo_missing_og_image",
+      "category": "seo",
+      "severity": "low",
+      "title": "Missing Open Graph (og:image) preview tag",
+      "count": 67,
+      "pct": 41.4
+    },
+    {
+      "code": "trk_no_ad_pixel",
+      "category": "tracking",
+      "severity": "medium",
+      "title": "No ad tracking pixels detected (no GTM)",
+      "count": 66,
+      "pct": 40.7
+    },
+    {
+      "code": "trk_no_analytics",
+      "category": "tracking",
+      "severity": "high",
+      "title": "No GTM or GA4 analytics detected",
+      "count": 64,
+      "pct": 39.5
+    },
+    {
+      "code": "seo_heading_skip",
+      "category": "seo",
+      "severity": "low",
+      "title": "Skipped heading hierarchy level",
+      "count": 52,
+      "pct": 32.1
+    },
+    {
+      "code": "loc_missing_dir",
+      "category": "localization",
+      "severity": "medium",
+      "title": "Missing HTML dir attribute",
+      "count": 49,
+      "pct": 30.2
+    },
+    {
+      "code": "seo_missing_h1",
+      "category": "seo",
+      "severity": "high",
+      "title": "Missing H1 heading",
+      "count": 46,
+      "pct": 28.4
+    },
+    {
+      "code": "ai_missing_sitemap",
+      "category": "aiReadiness",
+      "severity": "medium",
+      "title": "No XML sitemap found",
+      "count": 45,
+      "pct": 27.8
+    },
+    {
+      "code": "seo_missing_jsonld",
+      "category": "seo",
+      "severity": "medium",
+      "title": "No JSON-LD structured data found",
+      "count": 45,
+      "pct": 27.8
+    },
+    {
+      "code": "seo_missing_image_alt",
+      "category": "seo",
+      "severity": "low",
+      "title": "Images missing alt attributes",
+      "count": 40,
+      "pct": 24.7
+    },
+    {
+      "code": "seo_missing_canonical",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Missing canonical link tag",
+      "count": 38,
+      "pct": 23.5
+    },
+    {
+      "code": "ai_missing_robots",
+      "category": "aiReadiness",
+      "severity": "medium",
+      "title": "Missing /robots.txt",
+      "count": 37,
+      "pct": 22.8
+    },
+    {
+      "code": "seo_missing_meta_description",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Missing meta description",
+      "count": 37,
+      "pct": 22.8
+    },
+    {
+      "code": "loc_rtl_mismatch",
+      "category": "localization",
+      "severity": "high",
+      "title": "Arabic content missing dir=\"rtl\"",
+      "count": 31,
+      "pct": 19.1
+    },
+    {
+      "code": "loc_lang_mismatch",
+      "category": "localization",
+      "severity": "high",
+      "title": "Arabic content / HTML lang mismatch",
+      "count": 22,
+      "pct": 13.6
+    },
+    {
+      "code": "trk_multiple_ids",
+      "category": "tracking",
+      "severity": "medium",
+      "title": "Multiple tracking IDs for same ad platform",
+      "count": 18,
+      "pct": 11.1
+    },
+    {
+      "code": "seo_moderate_ttfb",
+      "category": "seo",
+      "severity": "low",
+      "title": "Moderate server TTFB (800–2,000 ms)",
+      "count": 18,
+      "pct": 11.1
+    },
+    {
+      "code": "seo_canonical_mismatch",
+      "category": "seo",
+      "severity": "low",
+      "title": "Canonical URL differs from final URL",
+      "count": 16,
+      "pct": 9.9
+    },
+    {
+      "code": "seo_redirect_chain",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Multi-hop redirect chain (>=2 hops)",
+      "count": 13,
+      "pct": 8.0
+    },
+    {
+      "code": "seo_multiple_h1",
+      "category": "seo",
+      "severity": "low",
+      "title": "Multiple H1 headings on homepage",
+      "count": 12,
+      "pct": 7.4
+    },
+    {
+      "code": "loc_missing_x_default",
+      "category": "localization",
+      "severity": "low",
+      "title": "Multilingual hreflang missing x-default",
+      "count": 10,
+      "pct": 6.2
+    },
+    {
+      "code": "trk_duplicate_init",
+      "category": "tracking",
+      "severity": "high",
+      "title": "Duplicate tracking pixel initialization",
+      "count": 5,
+      "pct": 3.1
+    },
+    {
+      "code": "seo_slow_ttfb",
+      "category": "seo",
+      "severity": "high",
+      "title": "Slow server TTFB (>2,000 ms)",
+      "count": 3,
+      "pct": 1.9
+    }
+  ],
+  "top_actionable_issues": [
+    {
+      "code": "trk_no_ad_pixel",
+      "category": "tracking",
+      "severity": "medium",
+      "title": "No ad tracking pixels detected (no GTM)",
+      "count": 66,
+      "pct": 40.7
+    },
+    {
+      "code": "trk_no_analytics",
+      "category": "tracking",
+      "severity": "high",
+      "title": "No GTM or GA4 analytics detected",
+      "count": 64,
+      "pct": 39.5
+    },
+    {
+      "code": "loc_missing_dir",
+      "category": "localization",
+      "severity": "medium",
+      "title": "Missing HTML dir attribute",
+      "count": 49,
+      "pct": 30.2
+    },
+    {
+      "code": "seo_missing_h1",
+      "category": "seo",
+      "severity": "high",
+      "title": "Missing H1 heading",
+      "count": 46,
+      "pct": 28.4
+    },
+    {
+      "code": "ai_missing_sitemap",
+      "category": "aiReadiness",
+      "severity": "medium",
+      "title": "No XML sitemap found",
+      "count": 45,
+      "pct": 27.8
+    },
+    {
+      "code": "seo_missing_jsonld",
+      "category": "seo",
+      "severity": "medium",
+      "title": "No JSON-LD structured data found",
+      "count": 45,
+      "pct": 27.8
+    },
+    {
+      "code": "seo_missing_canonical",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Missing canonical link tag",
+      "count": 38,
+      "pct": 23.5
+    },
+    {
+      "code": "ai_missing_robots",
+      "category": "aiReadiness",
+      "severity": "medium",
+      "title": "Missing /robots.txt",
+      "count": 37,
+      "pct": 22.8
+    },
+    {
+      "code": "seo_missing_meta_description",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Missing meta description",
+      "count": 37,
+      "pct": 22.8
+    },
+    {
+      "code": "loc_rtl_mismatch",
+      "category": "localization",
+      "severity": "high",
+      "title": "Arabic content missing dir=\"rtl\"",
+      "count": 31,
+      "pct": 19.1
+    },
+    {
+      "code": "loc_lang_mismatch",
+      "category": "localization",
+      "severity": "high",
+      "title": "Arabic content / HTML lang mismatch",
+      "count": 22,
+      "pct": 13.6
+    },
+    {
+      "code": "trk_multiple_ids",
+      "category": "tracking",
+      "severity": "medium",
+      "title": "Multiple tracking IDs for same ad platform",
+      "count": 18,
+      "pct": 11.1
+    }
+  ]
+}
