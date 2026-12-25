@@ -1,5 +1,6 @@
 # State of MENA E-Commerce Readiness 2027
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25642169.svg)](https://doi.org/10.5281/zenodo.25642169)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-E2B74B.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0899--0876-A6CE39.svg)](https://orcid.org/0009-0001-0899-0876)
 [![Sample Size](https://img.shields.io/badge/Sample-N%20%3D%20162%20MENA%20Stores-0B1320.svg)](dataset/mena_stores_2027_anonymized.csv)
@@ -86,7 +87,7 @@
 ## How to Cite
 
 **APA:**
-> Abdelhamed, A. (ORCID: 0009-0001-0899-0876) (2026). *State of MENA E-Commerce Readiness 2027: Technical SEO, Arabic RTL Localization, Ad Tracking, and AI Crawlability Across Public Storefronts* (Version 1.0.0) [Dataset & Report]. GitHub / Zenodo. https://github.com/elalmy/mena-ecommerce-readiness-study-2027
+> Abdelhamed, A. (ORCID: 0009-0001-0899-0876) (2026). *State of MENA E-Commerce Readiness 2027: Technical SEO, Arabic RTL Localization, Ad Tracking, and AI Crawlability Across Public Storefronts* (Version v1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25642169
 
 **BibTeX:**
 ```bibtex
@@ -95,9 +96,10 @@
   title     = {State of MENA E-Commerce Readiness 2027: Technical SEO, Arabic RTL Localization, Ad Tracking, and AI Crawlability Across Public Storefronts},
   year      = {2026},
   month     = dec,
-  version   = {1.0.0},
-  publisher = {Zenodo / GitHub},
-  url       = {https://github.com/elalmy/mena-ecommerce-readiness-study-2027}
+  version   = {v1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25642169},
+  url       = {https://doi.org/10.5281/zenodo.25642169}
 }
 ```
 
