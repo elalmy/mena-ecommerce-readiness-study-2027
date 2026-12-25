@@ -1,0 +1,45 @@
+{
+  "title": "State of MENA E-Commerce Readiness 2027: Technical SEO, Arabic RTL Localization, Ad Tracking, and AI Crawlability Across Public Storefronts",
+  "description": "An open empirical benchmark study auditing Technical SEO, Arabic RTL Localization, Ad Tracking Hygiene, and AI Crawlability (robots.txt AI bots, /llms.txt, Accept: text/markdown, MCP server cards) across 162 cleanly audited public e-commerce storefronts (from 246 candidates) across Egypt, Saudi Arabia, the UAE, Kuwait, and broader MENA on December 25, 2026, using the open-source HTTP-only apify-mena-store-auditor v1.0.0 engine. Includes full English and Arabic PDF reports, 12 high-resolution charts, anonymized CSV/JSON datasets, and reproducible analysis scripts.",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Abdelhamed, Ahmed",
+      "orcid": "0009-0001-0899-0876",
+      "affiliation": "Independent Researcher & E-Commerce Consultant (ahmed-abdelhamed.com)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "MENA e-commerce",
+    "Arabic RTL",
+    "technical SEO",
+    "ad tracking",
+    "Meta Pixel",
+    "AI crawlability",
+    "llms.txt",
+    "robots.txt",
+    "Salla",
+    "Zid",
+    "Shopify",
+    "WooCommerce",
+    "Egypt",
+    "Saudi Arabia",
+    "UAE"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ahmed-abdelhamed.com/en/mena-ecommerce-study-2027/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/elalmy/apify-mena-store-auditor",
+      "relation": "isCompiledBy",
+      "scheme": "url"
+    }
+  ]
+}
